@@ -1,0 +1,46 @@
+body {
+    display: flex;
+    justify-content: center;
+    padding-top : 40px;
+    background : #dfe5e2;
+    font-family: arial, sans-serif;
+}
+
+main {
+    width: 300px;
+    background : #1f2d29;
+    padding : 16px;
+    border-radius : 16px;
+}
+
+#screen {
+    display : block;
+    background : white;
+    padding : 12px;
+    margin-bottom : 12px;
+    text-align : right;
+    overflow : auto;
+    font-size : 32px;
+    
+}
+
+.keys{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+}
+
+button {
+    height : 56px;
+    font-size : 24px;
+    border-radius : 8px;
+    border : none;
+    background : #dfe5e2;
+    cursor : pointer;
+}
+
+.equals {
+    grid-column : span 4;
+    background : #f2b134;
+    
+}
