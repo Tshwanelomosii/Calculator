@@ -33,7 +33,7 @@ function press(key) {
     }
       document.querySelectorAll('button').forEach((button) =>
     {
-        buton.addEventListener('click',()=>
+        button.addEventListener('click',()=>
         press(button.textContent));
     })
 
